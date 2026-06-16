@@ -1,0 +1,90 @@
+GET http://localhost:5102/api/stock?PageSize=2
+
+###
+
+GET http://localhost:5102/api/stock
+
+### 
+
+POST http://localhost:5102/api/stock
+Host: localhost
+Content-Type: application/json
+
+{
+
+}
+
+###
+PUT http://localhost:5102/api/stock/7
+Content-Type: application/json
+
+{
+  "Symbol": "AAPL",
+  "CompanyName": "Something",
+  "Purchase": 185.50,
+  "LastDiv": 12.2,
+  "Industry": "Tech",
+  "MarketCap": 123446789
+}
+
+###
+
+DELETE http://localhost:5102/api/stock/7
+
+###
+
+GET http://localhost:5102/api/comment
+
+###
+GET http://localhost:5102/api/comment/12
+
+
+### 
+
+POST http://localhost:5102/api/comment/5
+Host: localhost
+Content-Type: application/json
+
+{
+  "Title": "Tech Languages",
+  "Content": "C# and dotnet",
+}
+
+###
+PUT http://localhost:5102/api/comment/12
+Content-Type: application/json
+
+{
+  "Title": "Tech Languages",
+  "Content": "C# and dotnet",
+}
+
+###
+
+DELETE http://localhost:5102/api/comment/13
+
+###
+POST http://localhost:5102/api/account/register
+Host: localhost
+Content-Type: application/json  
+
+{
+  "Username": "Investor24567wefd",
+  "Password": "TheInvestorTryingtoInvest1ef23__",
+  "Email": "InvestPersodfefn@gmail.com"
+}
+
+###
+POST http://localhost:5102/api/account/login
+Host: localhost
+Content-Type: application/json  
+
+{
+  "Username": "Investor24567",
+  "Password": "TheInvestorTryingtoInvest123__",
+}
+
+###
+
+GET http://localhost:5102/api/portfolio
+
