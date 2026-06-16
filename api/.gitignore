@@ -1,0 +1,40 @@
+# =========================
+# Build output
+# =========================
+bin/
+obj/
+
+# =========================
+# User secrets & sensitive config
+# =========================
+appsettings.Development.json
+appsettings.Local.json
+.env
+secrets.json
+
+# =========================
+# Visual Studio / Rider / VS Code
+# =========================
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Entity Framework
+# =========================
+Migrations/*Designer.cs
+Migrations/*Snapshot.cs
